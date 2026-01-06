@@ -207,7 +207,7 @@ export default function Contact() {
                         Prefer to chat directly?
                     </p>
                     <a
-                        href="mailto:hello@gravitonlabs.dev"
+                        href="mailto:antigravitonlabs@gmail.com"
                         style={{ color: 'var(--accent)', fontWeight: '500', textDecoration: 'none' }}
                     >
                         antigravitonlabs@gmail.com
